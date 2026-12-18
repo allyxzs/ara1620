@@ -1,0 +1,11 @@
+{
+  "cell_type": "plant",
+  "selected": [
+    "nucleus",
+    "mitochondrion",
+    "chloroplast",
+    "vacuole",
+    "cell_wall",
+    "ribosome"
+  ]
+}
